@@ -11,7 +11,7 @@
 
 local PLUGIN = PLUGIN
 
-PLUGIN.name = "Loading Character Anim"
+PLUGIN.name = "Character Load Anim"
 PLUGIN.author = "Sunshi"
 PLUGIN.description = "loading animation when loading a character."
 
