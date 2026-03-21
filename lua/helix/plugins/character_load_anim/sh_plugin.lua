@@ -21,7 +21,7 @@ util.AddNetworkString("ixcharacerloadanim")
 
 function PLUGIN:PrePlayerLoadedCharacter(client, character, currentChar)
 
-net.Start("characerloadanim")
+net.Start("ixcharacerloadanim")
 if currentChar != nil then 
 net.WriteVector(currentChar:GetPlayer():GetPos())
 else
