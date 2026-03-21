@@ -17,7 +17,7 @@ PLUGIN.description = "loading animation when loading a character."
 
 if SERVER then 
 
-util.AddNetworkString("characerloadanim")
+util.AddNetworkString("ixcharacerloadanim")
 
 function PLUGIN:PrePlayerLoadedCharacter(client, character, currentChar)
 
@@ -59,7 +59,6 @@ local function LoadingZoom(pos,nosound)
 end
 
 function CharacerLoadAnim(currentChar,currentCharModel)
-    print(currentChar)
     if not IsValid(LocalPlayer()) then return end
     local color = Color(ix.config.Get("color").r,ix.config.Get("color").g,ix.config.Get("color").b)
 
@@ -181,7 +180,7 @@ function CharacerLoadAnim(currentChar,currentCharModel)
     end
 end
 
-net.Receive("characerloadanim", function()
+net.Receive("ixcharacerloadanim", function()
     local vec = net.ReadVector()
     CharacerLoadAnim(vec)
 end)
